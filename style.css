@@ -1,0 +1,772 @@
+
+.navbar {
+  box-shadow: 0 4px 7px rgba(0,0,0,0.1);
+  background-color: white !important;
+}
+
+
+.logo-img {
+  height: 75px;
+  width: auto;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+/* Text tight karne ke liye */
+.brand-text {
+  line-height: 1;
+}
+
+/* EduGoan text */
+.text-orange {
+  color: #ff9900;
+  font-size: 25px;
+}
+
+/* School of Technology badge */
+.tech-badge {
+  display: inline-block;
+  background-color: #ff9900;
+  color: #000;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  width: fit-content;
+  margin-top: 4px;
+  font-weight: 400;
+}
+
+
+
+
+
+.navbar-nav .nav-link {
+  font-size: 15px;
+  padding: 0.5rem 1rem;
+  color: black;
+  text-align: center;
+  font-weight: 400 !important;
+}
+.navbar-nav .nav-link:hover{
+    color: #ff9900;
+}
+
+.contact-btn {
+      background-color: #ff9900 !important;
+      color:black !important;
+      border-radius: 20px !important;
+      font-weight: 600;
+      transition: background-color 0.3s, transform 0.3s;
+    }
+    .contact-btn:hover {
+      background-color: #e68a00 !important;
+      transform: scale(1.05);
+    }
+
+.navbar-nav {
+  gap: 1rem; 
+}
+@media (max-width: 992px) {
+  .navbar-nav {
+    gap: 0;
+  }
+  .nav-item {
+    text-align: center;
+    margin: 0.5rem 0;
+  }
+}
+/* HERO SECTION */
+.hero-section {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+
+/* BADGE */
+/* BADGE */
+.campus-badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: #000;          /* BLACK BACKGROUND */
+  color: #fff;               /* WHITE TEXT */
+  font-weight: 600;
+}
+
+
+/* MAIN TITLE */
+.hero-title {
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+/* HIGHLIGHT TEXT */
+.hero-title .highlight {
+  color: #ff9900;
+}
+
+/* SUB TITLE */
+.hero-subtitle {
+  font-size: 14px;
+  margin-top: 6px;
+  color: #555;
+}
+
+/* FEATURES LIST */
+.feature-list {
+  padding-left: 0;
+}
+
+.feature-list li {
+  list-style: none;
+  font-size: 13px;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* TICK ICON */
+.tick {
+  font-size: 14px;
+  color: #ff9900;
+}
+
+/* HERO IMAGE */
+.hero-img {
+  max-width: 85%;
+}
+
+/* hero section */
+body {
+    font-family: Arial, sans-serif;
+}
+.btn-orange {
+  background-color: #ff9900 !important;
+  color: #000;
+  font-weight: 900;
+  border-radius: 110px !important;
+  font-size: 1.2rem;     /* responsive font size */
+  white-space: normal;
+  padding-left: 3rem;    /* extra width */
+  padding-right: 3rem;
+}
+
+.btn-orange:hover {
+  background-color: #e68a00;
+  color: #000;
+}
+
+/* Hero Section */
+.hero-bg {
+  background:
+    linear-gradient(to right,
+      rgba(0,0,0,0.2) 40%,
+      rgba(0,0,0,0.9) 70%),
+    url("image/bg.png");
+
+  background-size: cover;
+  background-position: left center;
+  min-height: 420px;
+}
+
+.hero-black {
+  background-color: #000;
+}
+
+.hero-content {
+  padding-left: 30px;
+}
+
+.hero-block {
+  position: relative;
+  padding-top: 12px;
+  margin-top: 20px;
+}
+
+.hero-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80%;
+  height: 1px;
+  background: rgba(255,255,255,0.4);
+}
+
+.hero-block h6 {
+  margin-bottom: 4px;
+}
+
+.hero-block p {
+  margin-bottom: 0;
+  line-height: 1.4;
+}
+
+.btn-orange {
+  background-color: #ff9900 !important;
+  color: #000;
+  border-radius: 30px;
+  font-weight: 600;
+  border: none;
+}
+
+.btn-orange:hover {
+  background-color: #e68a00;
+}
+
+
+.course-section {
+  padding-bottom: 180px; /* buttons ke liye jagah */
+}
+
+/* cards wrapper */
+.cards-up {
+  transform: translateY(-87px); /* desktop safe overlap */
+  position: relative;
+  z-index: 5;
+}
+
+/* card design */
+.course-card {
+  background: #fff3e8;
+  border-radius: 18px;
+  padding: 32px 26px;
+  height: 100%;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.15);
+}
+
+/* headings */
+.course-card h5 {
+  font-size: 19px;
+  font-weight: 700;
+}
+.course-card .btn {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.edugoan-btn {
+  background-color: #ff9900 !important;
+  color: #000;
+  font-weight: 900;
+  border-radius: 110px !important;
+  font-size: 1.2rem;     
+  white-space: normal;
+  padding-left: 3rem;    
+  padding-right: 3rem;
+  margin-top: -220px;
+}
+
+.btn-orange:hover {
+  background-color: #e68a00;
+}
+/* what make eudgoan special */
+/* ORANGE BG */
+/* IMAGE WRAPPER */
+.bg-orange {
+  background-color: #ff9900;
+  margin-top: -80px;
+}
+
+/* SCROLL AREA */
+.scroll-cards {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 1rem;
+}
+.scroll-cards::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.custom-card {
+  width: 260px;
+  flex: 0 0 auto;
+  border-radius: 22px;
+  overflow: hidden;
+  background: #fff;
+  scroll-snap-align: start;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* IMAGE */
+.img-wrap {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 22px;
+}
+.img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* TEXT STRIP */
+.img-overlay {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 48px;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.img-overlay h5 {
+  margin: 0;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+/* ARROWS */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  z-index: 20;
+}
+.nav-btn.left { left: -12px; }
+.nav-btn.right { right: -12px; }
+
+/* DOTS */
+.feature-dots-wrap {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.feature-dot {
+  width: 9px;
+  height: 9px;
+  background: #000;
+  border-radius: 50%;
+  opacity: 0.4;
+  cursor: pointer;
+}
+.feature-dot.active {
+  opacity: 1;
+  transform: scale(1.3);
+}
+/* compnay hyer */
+.logo-slider {
+  width: 100%;
+  overflow: hidden;       
+  padding: 15px 0;
+}
+
+
+.logo-track {
+  display: flex;
+  width: max-content;     
+}
+
+
+.logo-group {
+  display: flex;
+  width: 50%;
+  justify-content: space-evenly; 
+  align-items: center;
+}
+
+
+@keyframes moveLeft {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-1200px);
+  }
+}
+
+@keyframes moveRight {
+  from {
+    transform: translateX(-1200px);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.scroll-left {
+  animation: moveLeft 18s linear infinite;
+}
+
+.scroll-right {
+  animation: moveRight 18s linear infinite;
+}
+
+/* why sould edugoan join topic css */
+.hero-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+
+  margin-bottom: clamp(-90px, -8vw, -50px);
+}
+
+/* sirf jab space allow kare (large layout feel) */
+.slanted-wrap .col-lg-5 {
+  padding-bottom: 40px;  /* image niche dikhegi, text safe */
+}
+
+
+
+/* icon box */
+.icon-box {
+  min-width: 44px;
+  height: 44px;
+  background-color: #ff9900 !important; /* FORCE ORANGE */
+  color: #ffffff !important;           /* ICON WHITE */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+/* outer wrapper with pattern */
+.slanted-wrap {
+  background:
+    
+    url("image/backbg.png");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+/* slanted white layer */
+.slanted-wrap::before {
+  content: "";
+  position: absolute;
+  inset: -40px;
+
+  transform: rotate(-2deg);
+  z-index: 0;
+  border-radius: 30px;
+}
+
+/* keep content above */
+.slanted-wrap > * {
+  position: relative;
+  z-index: 2;
+}
+
+/* background pattern feel */
+.bg-light {
+  background:
+  
+    url("https://www.transparenttextures.com/patterns/cubes.png");
+}
+
+    /* address */
+    .campus-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 18px;
+  border: 1px solid #e6e6e6;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.campus-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* content wrapper */
+.campus-body {
+  padding: 20px 10px 10px;
+}
+
+/* SAME LABEL FIX */
+.campus-title {
+  font-size: 20px;
+  font-weight: 700;
+  min-height: 72px;        /* ⭐ key line */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.campus-title span {
+  font-size: 17px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.campus-address {
+  font-size: 14px;
+  color: #666;
+  margin-top: 12px;
+}
+
+.call-text{
+  color: #ff9900;
+  font-size: 24px;
+  margin-top: -20px !important;
+}
+/* SECTION BLACK */
+.mentor-section {
+  background-color: #000;
+}
+
+.mentor-card {
+  text-align: center;
+  color: #fff;
+}
+
+.mentor-info h5 {
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.mentor-info > p {
+  font-size: 14px;
+  color: #ccc;   /* role (Co-Founder) */
+  margin-bottom: 8px;
+}
+
+.mentor-desc {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #bfbfbf;   /* light Bootstrap-type text */
+  margin-bottom: 18px;
+  max-width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.mentor-btnn{
+  background-color: #ff9900 !important;
+
+}
+.mentor-section{
+  background:#000;
+  padding:13px 0 0px;
+}
+/* CARD */
+.mentor-card{
+  position:relative;
+  background:#000;
+  border-radius:18px;
+  text-align:center;
+
+  padding-top:170px;  
+  margin-top:57px;    
+}
+
+.mentor-img{
+  position:absolute;
+  top:-100px;          
+  left:50%;
+  transform:translateX(-50%);
+  width:75%;           
+  border-radius:16px;
+  overflow:hidden;
+  z-index:5;
+}
+
+.mentor-img img{
+  width:100%;
+  aspect-ratio: 4 / 3;
+  object-fit:cover;
+  border-radius:16px;
+  display:block;
+}
+.mentor-info{
+  margin-top:30px;
+  padding-bottom:30px;
+  position:relative;
+  z-index:10;
+  background:#000;
+}
+
+
+
+.mentor-info h5{
+  color:#fff;
+  margin-bottom:4px;
+  margin-top: -73px;
+}
+
+.mentor-info p{
+  color:#ccc;
+  font-size:14px;
+  margin-bottom:14px;
+  margin-top: 9px;
+}
+
+/* ICONS */
+.social{
+  display:flex;
+  justify-content:center;
+  gap:12px;
+}
+
+.social a{
+  width:36px;
+  height:36px;
+  background:#ff9900;
+  color:#000;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-size:14px;
+}
+
+
+
+
+/* Elgiblity and admsioon topic css */
+.timeline {
+  position: relative;
+}
+
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -14px;              
+  width: 2px;
+  height: 100%;
+  background: #f4b400;
+}
+.image-success{
+  width: 400px;
+  border-radius: 30px;
+
+}
+
+
+.scroll-dot {
+  position: absolute;
+  top: 0;
+  left: -23px;             
+  width: 18px;
+  height: 18px;
+  background: #f4b400;
+  border-radius: 50%;
+  box-shadow: 0 0 12px rgba(244,180,0,0.8);
+}
+
+@supports (display: grid) {
+  @media (min-width: 768px) {
+    .timeline::before {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .scroll-dot {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+}
+/* scholarship css */
+.scholar-card {
+  background: #e0e0e0;
+  border-radius: 14px;
+  padding: 28px 20px;
+}
+
+.icon-wrap {
+  width: 60px;
+  height: 60px;
+  background: #ff9900;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-wrap i {
+  font-size: 26px;
+  color: #000;
+}
+
+.scholar-card p {
+  font-size: 14px;
+  color: #333;
+}
+
+
+
+  /* ---------- CONTACT BUTTON ---------- */
+  .contact-btn{
+    background:#ff9900;
+    color:#000;
+    border:none;
+    font-weight:600;
+    padding:8px 22px;
+  }
+
+  .contact-btn:hover{
+    background:#e68a00;
+  }
+
+  /* ---------- FORM BOX ---------- */
+  .form-box{
+  background:linear-gradient(180deg,#ffe98a,#ff9900);
+  border-radius:18px;
+  max-width:520px;        /* 👈 SLIM WIDTH */
+  padding:28px 26px;     /* 👈 kam padding */
+}
+
+.slim-input{
+  padding:10px 14px;     /* 👈 slim input */
+  border-radius:8px;
+  font-size:15px;
+}
+
+.footer {
+      
+      color: #fff;
+      padding: 40px 20px;
+      margin-top: -181px;
+    }
+    .footer a {
+      color: #fff;
+      text-decoration: none;
+    }
+    .footer a:hover {
+      text-decoration: underline;
+    }
+    .footer h5 {
+      margin-bottom: 15px;
+      font-size: 18px;
+    }
+    .social-icons a {
+      font-size: 20px;
+      margin-right: 10px;
+      color: #fff;
+    }
+    .footer .row {
+      align-items: stretch; /* sab column equal height */
+    }
+    .footer-logo img {
+      max-width: 120px;
+      height: auto;
+    }
+
